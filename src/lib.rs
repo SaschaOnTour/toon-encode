@@ -176,8 +176,15 @@ mod tests {
         ]);
         let toon = encode_toon(&val, 0);
         // Newline in value must be escaped, not break the row format
-        assert!(toon.contains("\"line1\\nline2\""), "newline should be escaped, got: {toon}");
-        assert_eq!(toon.lines().count(), 3, "should be header + 2 rows, got: {toon}");
+        assert!(
+            toon.contains("\"line1\\nline2\""),
+            "newline should be escaped, got: {toon}"
+        );
+        assert_eq!(
+            toon.lines().count(),
+            3,
+            "should be header + 2 rows, got: {toon}"
+        );
     }
 
     #[test]
