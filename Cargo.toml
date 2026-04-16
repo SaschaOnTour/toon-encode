@@ -1,6 +1,6 @@
 [package]
 name = "toon-encode"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Minimal TOON encoder — Token-Oriented Object Notation for LLM output"
 license = "MIT"
