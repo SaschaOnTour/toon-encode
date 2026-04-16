@@ -1,0 +1,16 @@
+[package]
+name = "toon-encode"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal TOON encoder — Token-Oriented Object Notation for LLM output"
+license = "MIT"
+repository = "https://github.com/SaschaOnTour/toon-encode"
+keywords = ["toon", "llm", "token-efficient", "serialization"]
+categories = ["encoding"]
+
+[dependencies]
+serde = "1.0"
+serde_json = "1.0"
+
+[dev-dependencies]
+serde = { version = "1.0", features = ["derive"] }
